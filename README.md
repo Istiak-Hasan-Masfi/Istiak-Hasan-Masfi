@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello 👋
 
-<!--
-**Istiak-Hasan-Masfi/Istiak-Hasan-Masfi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **quiet thinker, passionate coder**, and lifelong learner from Bangladesh.  
+I let **my code speak**—clean, efficient, and purposeful.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+- Deeply interested in **Data Science, AI, and Software Development**.  
+- Skilled in **C, C++, Java**, with a growing focus on **Python and modern tech stacks**.  
+- Curious by nature, I enjoy **solving problems that matter** and learning continuously.  
+
+---
+
+## 🌱 Currently Exploring
+- Advanced **AI & Machine Learning** techniques  
+- **Full-stack development** with modern frameworks  
+- Best practices for **software design, clean code, and scalability**
+
+---
+
+## ⚙️ Skills
+- **Languages:** C, C++, Java, Python and learning more...  
+- **Concepts:** OOP, Data Structures, Algorithms, Software Architecture  
+- **Tools & Platforms:** Git, GitHub, Linux, VS Code, CLI workflows  
+- **Mindset:** Problem-solving, detail-oriented, analytical thinking  
+
+---
+
+## ✨ Philosophy
+*"Code quietly. Impact loudly."*  
+I prefer letting **work, logic, and results** define my presence.
